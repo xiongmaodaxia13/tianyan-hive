@@ -1,0 +1,5 @@
+{
+  "schema": "rx-concentric-rings-v1",
+  "ring_centerline_radii_mm": [4.0, 14.0, 24.0],
+  "line_width_mm": 2.0
+}

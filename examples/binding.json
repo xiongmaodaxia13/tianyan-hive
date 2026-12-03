@@ -1,0 +1,5 @@
+{
+  "camera_aligned_plane_mm": [28, 35],
+  "receiver_reference_plane_mm": [32, 32],
+  "camera_observed_plane_mm": [25, 32]
+}
